@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Career Navigator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">Career<span>AI</span></div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </div>
+
+        <button class="nav-btn" onclick="startNavigator()">
+            Get Started
+        </button>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="tag">✨ AI-POWERED CAREER GUIDANCE</p>
+
+            <h1>
+                Build Your
+                <span>Future</span>
+                With AI
+            </h1>
+
+            <p class="description">
+                Discover the right career path based on your
+                skills, interests and goals.
+            </p>
+
+            <div class="buttons">
+
+                <button class="primary-btn" onclick="startNavigator()">
+                    Start Career Analysis →
+                </button>
+
+                <button class="secondary-btn" onclick="learnMore()">
+                    Learn More
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- AI Card -->
+        <div class="ai-card">
+
+            <div class="ai-icon">🤖</div>
+
+            <h2>AI Career Assistant</h2>
+
+            <p>
+                Your personal AI guide for career planning.
+            </p>
+
+            <div class="progress-box">
+
+                <div class="progress-text">
+                    <span>Career Match</span>
+                    <strong>92%</strong>
+                </div>
+
+                <div class="progress">
+                    <div class="progress-bar"></div>
+                </div>
+
+            </div>
+
+            <div class="career-result">
+                <span>🎯 Recommended</span>
+                <strong>AI / ML Engineer</strong>
+            </div>
+
+        </div>
+
+    </section>
+
+
+<!-- AI Career Analysis -->
+<section class="analysis-section" id="analysis">
+     <div class="section-heading">
+    <p>AI CAREER ANALYSIS</p>
+    <h2>Tell Us About Yourself</h2>
+</div>
+
+<div class="analysis-form">
+
+    <label>Your Name</label>
+    <input type="text" id="studentName" placeholder="Enter your name">
+
+    <label>Education</label>
+    <select id="education">
+        <option value="">Select your education</option>
+        <option>B.Tech</option>
+        <option>B.Sc</option>
+        <option>BCA</option>
+        <option>MCA</option>
+        <option>Other</option>
+    </select>
+
+    <label>Your Skills</label>
+    <input type="text" id="skills" placeholder="Example: Python, HTML, SQL">
+
+    <label>Your Interest</label>
+    <select id="interest">
+        <option value="">Select your interest</option>
+        <option>Artificial Intelligence</option>
+        <option>Web Development</option>
+        <option>Data Science</option>
+        <option>Cyber Security</option>
+    </select>
+
+    <label>Career Goal</label>
+    <input type="text" id="goal" placeholder="Example: Software Engineer">
+
+    <button class="primary-btn" onclick="analyzeCareer()">
+        Analyze My Career 🚀
+    </button>
+
+</div>
+
+<div id="result" class="result-box"></div>
+<div id="careerMatch"></div>
+
+</section>
+   </section>
+
+<!-- AI Chat Assistant -->
+<section class="chat-section" id="chat">
+
+    <div class="section-heading">
+        <p>AI ASSISTANT</p>
+        <h2>Ask Your Career Question 🤖</h2>
+    </div>
+
+    <div class="chat-box">
+
+        <div id="chatMessages" class="chat-messages">
+            <div class="bot-message">
+                👋 Hi! I'm your AI Career Assistant.
+            </div>
+        </div>
+
+        <div class="chat-input">
+            <input
+                type="text"
+                id="userQuestion"
+                placeholder="Ask your career question..."
+            >
+
+            <button onclick="askAI()">Send ➤</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Features -->
+<section class="features-section" id="features">
+    <!-- Features -->
+    <section class="features-section" id="features">
+
+        <div class="section-heading">
+
+            <p>WHAT WE OFFER</p>
+
+            <h2>Everything You Need To<br>
+                Plan Your Career</h2>
+
+        </div>
+
+
+        <div class="features">
+
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+
+                <h3>Career Recommendation</h3>
+
+                <p>
+                    Find careers that match your skills,
+                    interests and strengths.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">📚</div>
+
+                <h3>Skill Roadmap</h3>
+
+                <p>
+                    Get a personalized roadmap of
+                    skills you should learn.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">💡</div>
+
+                <h3>Project Suggestions</h3>
+
+                <p>
+                    Discover project ideas that
+                    improve your practical skills.
+                </p>
+            </div>
+
+
+            <div class="feature-card">
+                <div class="feature-icon">🎤</div>
+
+                <h3>Interview Preparation</h3>
+
+                <p>
+                    Practice interview questions
+                    for your target career.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <p>ABOUT THE PROJECT</p>
+
+        <h2>Your Career. Your Future. AI Powered.</h2>
+
+        <p>
+            AI Career Navigator helps students understand
+            their career options and create a personalized
+            learning path.
+        </p>
+
+    </section>
+
+
+    <footer>
+        <p>© 2026 AI Career Navigator | Student AI Project</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
